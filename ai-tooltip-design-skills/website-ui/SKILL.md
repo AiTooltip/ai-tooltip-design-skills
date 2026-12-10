@@ -3,7 +3,7 @@ name: website-ui
 description: Design, build, or critique intentional marketing websites and customer-facing interfaces. Use for responsive page structure, navigation, conversion paths, interaction, accessibility, and web-specific visual decisions. Combine with a project-specific Core Brand Skill when one exists.
 metadata:
   author: AI Tooltip
-  website: https://aitooltiphub.com
+  website: https://aitooltip.com
   youtube: https://www.youtube.com/@AI.Tooltip
 ---
 
@@ -130,4 +130,4 @@ Fix meaningful failures before delivery.
 
 ---
 
-Created by [AI Tooltip](https://aitooltiphub.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)
+Created by [AI Tooltip](https://aitooltip.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)

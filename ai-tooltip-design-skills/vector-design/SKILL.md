@@ -3,7 +3,7 @@ name: vector-design
 description: Create, edit, and critique accurate, scalable SVG artwork such as logos, icons, diagrams, illustrations, and geometric graphics. Use whenever the requested deliverable is SVG or editable vector artwork. Do not use for bitmap illustration or photo editing.
 metadata:
   author: AI Tooltip
-  website: https://aitooltiphub.com
+  website: https://aitooltip.com
   youtube: https://www.youtube.com/@AI.Tooltip
 ---
 
@@ -200,4 +200,4 @@ Fix meaningful failures before delivery.
 
 ---
 
-Created by [AI Tooltip](https://aitooltiphub.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)
+Created by [AI Tooltip](https://aitooltip.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)

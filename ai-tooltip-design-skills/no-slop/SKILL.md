@@ -3,7 +3,7 @@ name: no-slop
 description: Prevent generic, templated, obviously AI-generated visual design. Use when creating or critiquing websites, interfaces, social graphics, presentations, brand material, print, motion, and other designed artifacts.
 metadata:
   author: AI Tooltip
-  website: https://aitooltiphub.com
+  website: https://aitooltip.com
   youtube: https://www.youtube.com/@AI.Tooltip
 ---
 
@@ -293,4 +293,4 @@ Aim to make every design decision feel intentional.
 
 ---
 
-Created by [AI Tooltip](https://aitooltiphub.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)
+Created by [AI Tooltip](https://aitooltip.com) · [YouTube: @AI.Tooltip](https://www.youtube.com/@AI.Tooltip)
